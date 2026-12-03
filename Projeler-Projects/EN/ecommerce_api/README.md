@@ -171,5 +171,3 @@ Tests run against an in-memory SQLite database. The test configuration sets the 
 ```bash
 pip install pytest httpx
 pytest
-```
-```
